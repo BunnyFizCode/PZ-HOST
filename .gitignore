@@ -1,0 +1,12 @@
+dist/
+obj/
+bin/
+*.exe
+*.bak
+*.pzchar
+*.user
+.vs/
+Thumbs.db
+settings.ini
+modmap.txt
+*.zip
